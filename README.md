@@ -54,6 +54,13 @@
 - **购买方式**：淘宝商城
 - **注册优惠**：无
 
+#### [QCode.cc](https://qcode.cc)
+
+- **支持模型**：Claude Code、Codex
+- **价格**：¥63/月、¥120/月、¥230/月、¥375/月、¥520/月、¥860/月、¥1768/月
+- **购买方式**：微信、支付宝、信用卡、加密货币
+- **注册优惠**：暂无
+
 #### [Right Codes](https://right.codes/register?aff=fb78e9c7)
 
 - **支持模型**：Codex、Claude Code
@@ -81,6 +88,7 @@
 | [OpenClaudeCode](https://www.openclaudecode.cn/register?aff=66ee) | Claude Code、Codex、Gemini | 微信、支付宝         | 暂无           |
 | [Foxcode](https://foxcode.rjj.cc/auth/register?aff=H5836I) | Claude Code、Codex、Gemini | 支付宝 | 暂无           |
 | [Packy Code](https://www.packyapi.com/register?aff=2x7O)          | Claude Code、Codex、Gemini | 微信、支付宝、信用卡 | 注册送 1 美元  |
+| [QCode.cc](https://qcode.cc) | Claude Code、Codex | 微信、支付宝、信用卡、加密货币 | 暂无 |
 | [UU Code](https://www.uucode.org/auth?ref=KR4FP6XP)               | Claude Code、Codex        | 微信、支付宝         | 暂无           |
 | [YunWu](https://yunwu.ai/register?aff=jfKr4M)                     | Claude Code、Codex、Gemini | 微信、支付宝         | 注册送 0.20 元 |
 
