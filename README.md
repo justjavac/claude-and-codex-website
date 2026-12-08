@@ -83,6 +83,7 @@
 | [Packy Code](https://www.packyapi.com/register?aff=2x7O)          | Claude Code、Codex、Gemini | 微信、支付宝、信用卡 | 注册送 1 美元  |
 | [UU Code](https://www.uucode.org/auth?ref=KR4FP6XP)               | Claude Code、Codex        | 微信、支付宝         | 暂无           |
 | [YunWu](https://yunwu.ai/register?aff=jfKr4M)                     | Claude Code、Codex、Gemini | 微信、支付宝         | 注册送 0.20 元 |
+| [合流 API](https://interflow.lumemodo.com/?ref=V3YWTEY2) | Claude Code | 微信、支付宝 | 注册送 1 美元 |
 
 > 注：部分网站同时支持包月和按量付费，已分别列入对应类别。
 
