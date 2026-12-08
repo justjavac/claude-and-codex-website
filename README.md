@@ -49,10 +49,10 @@
 
 #### [huanvel](https://huanvel.com)
 
-- **支持模型**：Claude Code、Codex
-- **价格**：¥70/7天、¥180/月、¥330/月、¥390/月、¥470/月、¥880/月
-- **购买方式**：微信、支付宝
-- **注册优惠**：暂无
+- **支持模型**：Claude Code、Codex、Gemini 4、Grok
+- **价格**：¥10/2天全系体验卡；拼车 Gemini ¥35/7天·¥90/30天起，Codex ¥50/7天起，Claude ¥110/7天起；按量 Claude 0.7×/0.6×、GPT 0.2×/0.15×、Gemini 0.5×/0.4×、Grok 0.1×
+- **购买方式**：微信、支付宝（支持自助开票）
+- **注册优惠**：邀请好友送 7 天体验车；免费提供 macOS / Windows / Android 客户端 [VelCode](https://huanvel.com/download/)
 
 #### [Packy Code（Codex 包月）](https://codex.packycode.com)
 
@@ -83,7 +83,7 @@
 | [Cpass](https://cf.cpass.cc/register?aff=JFZj)                    | Claude Code、Codex、Gemini | 微信、支付宝         | 注册送 2 元    |
 | [Cubence](https://cubence.com/signup?code=SCYZTMP5)               | Claude Code、Codex、Gemini | 微信、支付宝         | 暂无           |
 | [DuckCoding](https://www.duckcoding.ai/register?aff=O0m6)         | Claude Code、Codex        | 支付宝               | 注册送 1 元    |
-| [huanvel](https://huanvel.com)                                    | Claude Code、Codex        | 微信、支付宝         | 充值满 ¥50 享 Claude 0.7× / GPT 0.2× |
+| [huanvel](https://huanvel.com)                                    | Claude Code、Codex、Gemini | 微信、支付宝         | ¥10/2天体验卡；邀请送7天体验车；按量低至 0.1×–0.6× |
 | [iKunCode](https://api.ikuncode.cc/register?aff=Q9eD)             | Claude Code、Codex        | 微信、支付宝         | 暂无           |
 | [Neko Code](https://nekocode.ai?aff=EKQK1E4D)                     | Claude Code、Codex        | 微信、支付宝         | 暂无           |
 | [OpenClaudeCode](https://www.openclaudecode.cn/register?aff=66ee) | Claude Code、Codex、Gemini | 微信、支付宝         | 暂无           |
