@@ -81,6 +81,7 @@
 | [OpenClaudeCode](https://www.openclaudecode.cn/register?aff=66ee) | Claude Code、Codex、Gemini | 微信、支付宝         | 暂无           |
 | [Foxcode](https://foxcode.rjj.cc/auth/register?aff=H5836I) | Claude Code、Codex、Gemini | 支付宝 | 暂无           |
 | [Packy Code](https://www.packyapi.com/register?aff=2x7O)          | Claude Code、Codex、Gemini | 微信、支付宝、信用卡 | 注册送 1 美元  |
+|[PiCode AI](https://picode.ai)|Claude Code、Codex、Gemini|微信、支付宝|添加客服领取|
 | [UU Code](https://www.uucode.org/auth?ref=KR4FP6XP)               | Claude Code、Codex        | 微信、支付宝         | 暂无           |
 | [YunWu](https://yunwu.ai/register?aff=jfKr4M)                     | Claude Code、Codex、Gemini | 微信、支付宝         | 注册送 0.20 元 |
 
