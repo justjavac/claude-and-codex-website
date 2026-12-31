@@ -83,6 +83,7 @@
 | [Packy Code](https://www.packyapi.com/register?aff=2x7O)          | Claude Code、Codex、Gemini | 微信、支付宝、信用卡 | 注册送 1 美元  |
 | [UU Code](https://www.uucode.org/auth?ref=KR4FP6XP)               | Claude Code、Codex        | 微信、支付宝         | 暂无           |
 | [YunWu](https://yunwu.ai/register?aff=jfKr4M)                     | Claude Code、Codex、Gemini | 微信、支付宝         | 注册送 0.20 元 |
+| [SuperToken](https://supertoken.id) | Claude Code、Codex、Cursor、Cline 等 | QRIS、印尼虚拟账户、借记卡、USDC | 预付费套餐，无订阅 |
 
 > 注：部分网站同时支持包月和按量付费，已分别列入对应类别。
 
